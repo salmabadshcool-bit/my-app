@@ -1,0 +1,40 @@
+<div class="app">
+
+  <!-- شاشة ترحيب -->
+  <div id="welcome" class="welcome-screen card">
+    <div class="welcome-inner">
+      <div class="logo-wrap">
+        <svg class="logo" width="84" height="84" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 2C9.243 2 7 4.243 7 7C7 9.757 9.243 12 12 12C14.757 12 17 9.757 17 7C17 4.243 14.757 2 12 2Z" fill="#FF80AB"/>
+          <path d="M4 20C4 15.5817 7.5817 12 12 12C16.4183 12 20 15.5817 20 20H4Z" fill="#4EC5D9"/>
+        </svg>
+      </div>
+
+      <h1>مرحبًا بك في <span class="app-name">صَوتي – Linky</span></h1>
+      <p class="lead">لنتعلم وننمو معًا بخطوات بسيطة وممتعة 🌈</p>
+
+      <div class="welcome-actions">
+        <button id="startBtn" class="btn primary">ابدأ الآن</button>
+        <button id="connectBtn" class="btn ghost" title="ربط سوار ذكي (تجريبي)">ربط سوار ذكي</button>
+      </div>
+
+      <div class="small-note">يمكنك لاحقًا ربط سوار ذكي ليمنح نجوم تلقائياً.</div>
+    </div>
+  </div>
+
+  <!-- الشريط العلوي -->
+  <header class="top card" role="banner" aria-label="شريط التطبيق">
+    <div class="title">
+      <h2 id="appTitle">صَوتي – Linky</h2>
+      <div class="subtitle">سهل — بصري — صوتي</div>
+    </div>
+    <div class="status">
+      <div class="stars">⭐ <span id="stars">0</span></div>
+    </div>
+  </header>
+
+  <!-- المحتوى الرئيسي يتغير بواسطة JS -->
+  <main id="main" class="main"></main>
+
+  <footer class="foot card">مصنوع للمشاركة في مسابقات المشاريع التعليمية — بالتوفيق!</footer>
+</div>
